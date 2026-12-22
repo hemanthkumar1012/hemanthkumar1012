@@ -33,7 +33,7 @@ Python, FastAPI, pgvector, BM25, ONNX Runtime
 [**Live demo**](https://retrieval-lab1.vercel.app) &nbsp;|&nbsp; [**Code**](https://github.com/hemanthkumar1012/retrieval-lab)
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/hemanthkumar1012/LedgerCrew"><img src="assets/ledgercrew.png" width="100%" alt="LedgerCrew: multi-agent workflow system. No agent can approve a payment; code and people decide."></a>
+<a href="https://github.com/hemanthkumar1012/LedgerCrew"><img src="assets/ledgercrew.png" width="100%" alt="LedgerCrew: multi-agent workflow system. No wrong payments in 4,254 stress-test runs."></a>
 
 Agents check supplier invoices against orders and past decisions. Anything doubtful goes to a person.
 
@@ -59,7 +59,7 @@ Plans a question, searches the web and arXiv, writes a cited report, then correc
 
 Python, Gemini API, BM25, embeddings, SQLite
 
-[**Code**](https://github.com/hemanthkumar1012/AI-Research-Agent)
+[**Live demo**](https://ai-research-agent-two-rouge.vercel.app) &nbsp;|&nbsp; [**Code**](https://github.com/hemanthkumar1012/AI-Research-Agent)
 </td>
 </tr>
 </table>
@@ -76,7 +76,7 @@ Python, Gemini API, WebSocket, SQLite<br>
 
 <img src="assets/results.png" width="100%" alt="Requests answered while a provider is down: 0.2% without the gateway, 100% with it. Keyword search nDCG@10: 0.42 with Postgres ranking, 0.69 with BM25. Test attacks stopped: 6 of 10 in the first version, 9 of 10 in AgentGuard now.">
 
-<sub>The outage test uses simulated providers. Search is measured on 300 BEIR SciFact queries. The first AgentGuard version stopped those six only by asking for approval on every request with an email address. Methods and limits: <a href="https://github.com/hemanthkumar1012/LLM-Gateway#measured-results">LLM Gateway</a>, <a href="https://github.com/hemanthkumar1012/retrieval-lab#benchmarks">Retrieval Lab</a>, <a href="https://github.com/hemanthkumar1012/agentguard#results">AgentGuard</a>.</sub>
+<sub>The outage test uses simulated providers. The LedgerCrew stress test damages scripted model answers on purpose; it does not use a real AI model. Search is measured on 300 BEIR SciFact queries. The first AgentGuard version stopped those six only by asking for approval on every request with an email address. Methods and limits: <a href="https://github.com/hemanthkumar1012/LLM-Gateway#measured-results">LLM Gateway</a>, <a href="https://github.com/hemanthkumar1012/retrieval-lab#benchmarks">Retrieval Lab</a>, <a href="https://github.com/hemanthkumar1012/agentguard#results">AgentGuard</a>.</sub>
 
 ## Tech stack
 
