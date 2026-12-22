@@ -50,7 +50,7 @@ A firewall between AI agents and their tools. It tracks where data came from and
 
 Python, FastAPI, Redis, OPA, Next.js
 
-[**Code**](https://github.com/hemanthkumar1012/agentguard)
+[**Live demo**](https://agentguard-lv3q.vercel.app) &nbsp;|&nbsp; [**Code**](https://github.com/hemanthkumar1012/agentguard)
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/hemanthkumar1012/AI-Research-Agent"><img src="assets/nyna.png" width="100%" alt="Nyna: AI research agent. Every cited sentence is checked against its source."></a>
