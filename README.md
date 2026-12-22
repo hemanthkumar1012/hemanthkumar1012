@@ -9,7 +9,9 @@
   <a href="mailto:hemanthkumaryadav13@gmail.com"><b>Email</b></a>
 </p>
 
-I work on LLM applications and the backends behind them: gateways, retrieval, multi-agent workflows and agent security. I am a final-year B.Tech Computer Science student in Tirupati, India, and I am looking for **AI engineer, backend and SDE roles**.
+Final-year B.Tech Computer Science student in Tirupati, India. I build LLM applications and the backends behind them.
+
+**Open to AI engineer, backend and SDE roles.** Write to me at [hemanthkumaryadav13@gmail.com](mailto:hemanthkumaryadav13@gmail.com).
 
 ## Projects
 
@@ -93,7 +95,3 @@ Aug 2026 to Sep 2026
 
 **B.Tech, Computer Science Engineering**, Sri Venkateswara University College of Engineering<br>
 2024 to 2027
-
-## Contact
-
-Hiring for an AI or backend role? Write to me at [hemanthkumaryadav13@gmail.com](mailto:hemanthkumaryadav13@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/v-hemanth-kumar-yadav/).
